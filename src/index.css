@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-cyber-dark text-white;
+  margin: 0;
+  overflow: hidden;
+}
+
+canvas {
+  touch-action: none;
+}
+
+.glass-panel {
+  @apply bg-cyber-glass backdrop-blur-md border border-cyber-neon/30 rounded-lg;
+}
+
+.neon-text {
+  @apply text-cyber-neon;
+  text-shadow: 0 0 10px rgba(188, 0, 255, 0.5);
+}
+
+.neon-border {
+  @apply border border-cyber-neon shadow-[0_0_10px_rgba(188,0,255,0.3)];
+}
